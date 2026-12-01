@@ -5789,3 +5789,113 @@ img, svg, video {
         height: 240px;
     }
 }
+/* =========================================
+   PAKSA SUSUNAN KEMAS DI SKRIN SEMPIT (TAB & TELEFON)
+   ========================================= */
+html, body {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+@media (max-width: 900px) {
+    main,
+    .hero,
+    .hero-text,
+    .hero-image,
+    .schedule-section,
+    .wheel-video-section,
+    .portfolio-book,
+    .book-page,
+    .portfolio-bottom,
+    .portfolio-green {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    .hero {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 20px !important;
+        padding: 20px 16px !important;
+        margin: 20px auto !important;
+        min-height: 0 !important;
+    }
+
+    .hero-text {
+        flex: none !important;
+        width: 100% !important;
+    }
+
+    .hero-text h1,
+    .hero-text h2,
+    .hero-text p {
+        max-width: 100% !important;
+        width: 100% !important;
+        white-space: normal !important;
+        word-break: normal !important;
+        overflow-wrap: break-word !important;
+        text-align: left !important;
+    }
+
+    .hero-image img {
+        width: 100% !important;
+        max-width: 320px !important;
+        height: auto !important;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .decoration-ribbon {
+        width: 85px !important;
+        top: -12px !important;
+        left: -8px !important;
+    }
+
+    .decoration-flowers {
+        width: 90px !important;
+        bottom: -8px !important;
+        right: -8px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 20px 12px !important;
+    }
+
+    .hero-text h1 {
+        font-size: 26px !important;
+        line-height: 1.25 !important;
+    }
+
+    .hero-text h2 {
+        font-size: 18px !important;
+    }
+
+    .hero-text p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    .welcome-curve {
+        height: 110px !important;
+    }
+
+    .welcome-curve text {
+        font-size: 24px !important;
+    }
+
+    nav {
+        gap: 8px !important;
+    }
+
+    nav a {
+        font-size: 14px !important;
+        padding: 7px 12px !important;
+    }
+}
